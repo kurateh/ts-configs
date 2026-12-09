@@ -81,6 +81,7 @@ export default [
 Rules:
 
 - `@kurateh/import-path`: 하위 모듈 import는 relative path를, 상위 모듈 import는 alias 기반 absolute path를 사용하도록 강제합니다.
+- `@kurateh/no-comments`: 기본 허용 접두사(`eslint`, `oxlint`, `global`)와 `allow` 옵션에 추가된 접두사로 시작하는 주석을 제외한 모든 주석을 금지합니다.
 
 ### `@kurateh/oxlint-config`
 

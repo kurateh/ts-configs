@@ -74,6 +74,7 @@ export default [
 Rules:
 
 - `@kurateh/import-path`: enforces relative imports for child modules and absolute alias imports for parent modules.
+- `@kurateh/no-comments`: disallows comments except those matching `eslint`, `oxlint`, `global`, or any additional `allow` prefixes.
 
 ### `@kurateh/oxlint-config`
 
