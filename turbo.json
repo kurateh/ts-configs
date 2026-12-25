@@ -9,7 +9,9 @@
       "cache": false
     },
     "format:check": {},
-    "test": {},
+    "test": {
+      "dependsOn": ["^build"]
+    },
     "//#lint:root": {
       "dependsOn": ["^build"]
     },

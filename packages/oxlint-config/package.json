@@ -23,7 +23,8 @@
   "scripts": {
     "build": "tsup",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "test": "vitest run"
   },
   "keywords": [],
   "license": "ISC",
@@ -31,6 +32,10 @@
     "@kurateh/eslint-plugin": "workspace:*",
     "eslint-plugin-perfectionist": "^5.10.0",
     "eslint-plugin-unused-imports": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "vitest": "^4.1.10"
   },
   "peerDependencies": {
     "oxlint": "^1.75.0",
