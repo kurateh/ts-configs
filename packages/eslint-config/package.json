@@ -23,7 +23,7 @@
     "email": "me@kurateh.com"
   },
   "repository": {
-    "url": "https://github.com/kurateh/ts-configs"
+    "url": "https://github.com/kurateh/ts-code-styles"
   },
   "license": "ISC",
   "dependencies": {
